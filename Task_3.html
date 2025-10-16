@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 
+    <link rel="stylesheet" href="Css/styles.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/normal.css">
+     -->
+    <title>Task 2 </title>
+</head>
+
+<body>
+    <div class="head-Title">
+        <h1>Task 2 </h1>
+    </div>
+    <form action="/submit.php" method="post" autocomplete="on">
+        <h2>Form</h2>
+        <div class="text">
+            <div class="name">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required minlength="5" maxlength="15"
+                    placeholder="5-15 characters">
+            </div>
+            <br>
+            <div class="password">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required minlength="8" maxlength="20"
+                    placeholder="8-20 characters">
+            </div>
+            <br>
+            <div class="area">
+                <label for="bio">Your Bio:</label><br>
+                <textarea id="bio" name="bio" rows="5" cols="40" placeholder="Write your bio here..."></textarea>
+
+            </div>
+            <br>
+        </div>
+        <p>What's programming langs U write: </p>
+        <div class="boxs">
+            <div class="chekboxs_group">
+                <input type="checkbox" id="C++" name="C++">
+                <label for="C++">C++</label>
+                <input type="checkbox" id="Python" name="Python">
+                <label for="Python">Python</label>
+                <input type="checkbox" id="JavaScript" name="JavaScript">
+                <label for="JavaScript">JavaScript</label>
+                <input type="checkbox" id="Java" name="Java">
+                <label for="Java">Java</label>
+                <input type="checkbox" id="all" name="all">
+                <label for="all">All of them </label>
+            </div>
+            <br>
+            <p>Your gender: </p>
+            <div class="radio_group">
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+            </div>
+            <br>
+            <div class="select">
+                <label for="country">Select your country:</label>
+                <select id="country" name="country">
+                    <option value="">--Please choose an option--</option>
+                    <option value="Egypt">EG</option>
+                    <option value="usa">USA</option>
+                    <option value="uk">UK</option>
+                    <option value="canada">Canada</option>
+                    <option value="australia">Australia</option>
+                    <option value="india">India</option>
+                </select>
+            </div>
+            <br>
+
+            <div class="file_upload">
+                <label for="upload">upload file</label>
+                <input type="file" name="file_upload" id="upload">
+            </div>
+
+            <br>
+            <div class="submit">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </div>
+            <br>
+        </div>
+    </form>
+    <br>
+    <div class="frame">
+        <iframe src="file:///C:/Users/zkari/OneDrive/Dokumenty/Web_Deveolping_Task/task_3.html"
+            frameborder="1"></iframe>
+        <!-- <iframe src="https://www.w3schools.com/" frameborder="1"></iframe> -->
+        <br>
+        <iframe srcdoc="
+     <h1>Hello from iframe </h1>  
+     <p>This content is written directly in the <strong>srcdoc</strong> attribute.</p>
+     " frameborder="1"></iframe>
+    </div>
+    <br>
+    <div class="media">
+        <video width="320" height="240" controls>
+            <source src="vedio/vedio1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <br>
+        <audio controls>
+            <source src="Audio/audio1.mp3" type="audio/mpeg">
+            <source src="Audio/audio1.m4a" type="audio/mp4">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+</body>
+
+</html>

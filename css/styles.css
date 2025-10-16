@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body{
+background-color: rgb(1 5 5 / 42%);
+color:aliceblue;
+}
+.head-Title{
+display: flex ;
+align-content: center;
+justify-content: center;
+
+}
+h1{
+    width: fit-content;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+form{
+    width: 500px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: baseline;
+    margin: 50px 0px;
+    background-color: #f5f5f44a;
+    padding: 20px;
+}
